@@ -1,0 +1,5 @@
+# Aura Lock - Secure Diary Vault
+# All dependencies are from Python Standard Library
+# No external packages required
+
+# Python version: 3.7+
